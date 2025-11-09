@@ -1,0 +1,42 @@
+{
+    "buttons": [
+        {
+            "name": "name",
+            "html" : "html"
+            
+        }
+    ],
+
+    "forms" : [
+        {
+            "name" : "name",
+            "html" : "html"
+        }
+    ],
+
+    "cards" : [
+        {
+            "name" : "name",
+            "html" : "html"
+        }
+    ],
+
+    "typography" : [
+        {
+            "name" : "name",
+            "html" : "html"
+        }
+    ],
+
+    "backgrounds" : [
+        {
+            "name" : "name",
+            "html" : "html"
+        }
+    ]
+
+
+    
+
+    
+}
